@@ -1,0 +1,15 @@
+[package]
+name = "quotascope"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Replay LLM request traces against rolling quotas and bounded FIFO admission"
+repository = "https://github.com/hiyuuma/quotascope"
+publish = false
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+lto = "thin"
+strip = true

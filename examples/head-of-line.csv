@@ -1,0 +1,7 @@
+id,arrival_ms,tokens,duration_ms
+warmup,0,8000,100
+large,100,9900,100
+small-a,200,500,100
+small-b,300,500,100
+small-c,400,500,100
+small-d,500,500,100

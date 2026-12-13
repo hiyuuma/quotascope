@@ -1,0 +1,7 @@
+/target/
+/artifacts/
+/local/
+.DS_Store
+/report.html
+/queue.html
+/decisions.json

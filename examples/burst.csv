@@ -1,0 +1,13 @@
+id,arrival_ms,tokens,duration_ms
+extract-a,0,3200,4200
+extract-b,200,2800,3000
+extract-c,450,1800,2400
+lookup-a,1000,400,1200
+lookup-b,1200,400,1000
+review-a,5000,3000,3500
+review-b,6500,1200,3000
+classify,11000,800,1500
+lookup-c,21000,400,1100
+review-c,45000,1600,2500
+summary-a,60000,2000,3400
+summary-b,62000,1500,2800
